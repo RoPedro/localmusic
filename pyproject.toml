@@ -1,0 +1,19 @@
+[project]
+name = "localmusic"
+version = "0.4.0"
+authors = [{ name = "Pedro Moreira", email = "pedro.lucas.rocha72@gmail.com" }]
+description = "A Discord bot that plays musics and sounds locally."
+readme = "README.md"
+requires-python = "==3.14.*"
+dependencies = ["python-dotenv", "nextcord"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = [
+    "ignore:'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16:DeprecationWarning:nextcord.member",
+]
+
+[project.urls]
+Homepage = "https://github.com/RoPedro/localmusic"
+Issues = "https://github.com/RoPedro/localmusic/issues"
